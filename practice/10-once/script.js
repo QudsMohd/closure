@@ -11,3 +11,21 @@
 const sayHi = () => console.log("Hi!");
 
 // your code
+
+function once(callback) {
+    let called = false;
+
+    return () => {
+        if (!called) {
+            called = true;
+            callback();
+        }
+    };
+}
+
+const sayHiOnce = once(sayHi);
+
+sayHiOnce();
+sayHiOnce();
+sayHiOnce();
+

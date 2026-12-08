@@ -10,5 +10,10 @@
 // 80
 
 let discount = 0.1;
+function priceWithDiscount(price) {
+    return price - (discount* price);
+
+}
+priceWithDiscount(100);
 
 // your code

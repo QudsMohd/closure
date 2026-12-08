@@ -10,3 +10,17 @@
 // Hi, Omar!
 
 // your code
+function makeGreeter(greeting) {
+    return function gre(name) {
+        return `${greeting}, ${name}`;
+
+    }
+}
+
+const h = makeGreeter('Hello');
+const hi= makeGreeter('Hi');
+console.log(h('quds'));
+console.log(hi('quds'));
+
+
+

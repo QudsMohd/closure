@@ -12,11 +12,20 @@
 
 function makeCounter() {
   let count = 0;
+  
 
   return () => {
     count++;
     return count;
   };
 }
+
+const A= makeCounter();
+const B = makeCounter();
+
+console.log(A());
+console.log(A());
+console.log(B());
+console.log(B());
 
 // your code

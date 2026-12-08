@@ -11,3 +11,29 @@
 // 0
 
 // your code
+
+function createCounter(start) {
+    let count = start;
+
+    return {
+        increment: () => count++,
+        decrement: () => count--,
+        getValue: () => count
+    };
+}
+
+
+const counter1 = createCounter(5);
+
+counter1.increment();
+counter1.increment();
+counter1.decrement();
+
+console.log(counter1.getValue());
+
+
+const counter2 = createCounter(0);
+console.log(counter2.getValue());
+
+
+
